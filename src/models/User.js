@@ -4,7 +4,8 @@ const userSchema = new mongoose.Schema(
   {
     email: { type: String, unique: true, required: true },
     password: { type: String, required: true },
-     refreshTokens: [{ type: String }],
+    resetOTP: { type: String },
+    resetOTPExpiry: { type: Date },
   },
   { timestamps: true }
 );

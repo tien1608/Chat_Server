@@ -1,0 +1,16 @@
+# Thư mục node_modules cho dự án Node.js
+node_modules/
+
+# File log
+*.log
+
+# Thư mục build/output
+dist/
+build/
+
+# File môi trường
+.env
+
+# File hệ thống (Windows)
+Thumbs.db
+.DS_Store
